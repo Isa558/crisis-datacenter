@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Rajdhani", "Trebuchet MS", "Arial Narrow", sans-serif;
+  color: #e2ebf5;
+  background: #020611;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(
+      1100px 580px at -10% -20%,
+      rgba(6, 182, 212, 0.22),
+      transparent 72%
+    ),
+    radial-gradient(
+      900px 520px at 100% -10%,
+      rgba(59, 130, 246, 0.2),
+      transparent 70%
+    ),
+    linear-gradient(180deg, #020711 0%, #01030a 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.panel-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 30px 30px;
+  background-position: center;
+}
+
+.mission-shell {
+  transition:
+    box-shadow 300ms ease,
+    background-color 300ms ease;
+}
+
+.mission-shell[data-critical="true"] {
+  background-color: rgba(69, 10, 10, 0.22);
+  box-shadow: inset 0 0 90px rgba(248, 113, 113, 0.16);
+}
+
+.log-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(103, 232, 249, 0.5) rgba(15, 23, 42, 0.8);
+}
+
+.log-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.log-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+.log-scroll::-webkit-scrollbar-thumb {
+  background: rgba(103, 232, 249, 0.45);
+  border-radius: 6px;
+}
