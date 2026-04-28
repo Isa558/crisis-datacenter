@@ -2,8 +2,7 @@
 
 ## Integrantes
 
-- Nombre completo 1
-- Nombre completo 2
+- maria carrillo vidales
 
 ## Tematica elegida
 

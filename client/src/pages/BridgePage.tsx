@@ -70,6 +70,15 @@ export function BridgePage() {
             Ejecuta acciones sobre enfriamiento, servidores y firewall. Todos los
             cambios se sincronizan por socket en tiempo real.
           </p>
+          <p
+            className={`mt-2 text-xs uppercase tracking-[0.14em] ${
+              connected ? 'text-emerald-300' : 'text-amber-300'
+            }`}
+          >
+            {connected
+              ? 'Conexion activa con servidor de crisis'
+              : 'Sin conexion: operando en modo local'}
+          </p>
 
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             {quickActions.map((item) => (
@@ -77,7 +86,6 @@ export function BridgePage() {
                 key={item.action}
                 type="button"
                 onClick={() => performAction(item.action)}
-                disabled={!connected}
                 className="rounded-md border border-slate-600 bg-slate-900/90 p-3 text-left transition hover:border-cyan-400/60 hover:bg-slate-800/90 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 <p className="text-sm font-semibold uppercase tracking-[0.12em] text-cyan-100">
@@ -107,7 +115,7 @@ export function BridgePage() {
             />
             <button
               type="submit"
-              disabled={!connected}
+              disabled={!command.trim()}
               className="rounded-md border border-cyan-300/60 bg-cyan-400/20 px-4 py-2 text-sm font-semibold text-cyan-100 transition hover:bg-cyan-300/30 disabled:cursor-not-allowed disabled:opacity-60"
             >
               Enviar
