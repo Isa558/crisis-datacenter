@@ -1,6 +1,17 @@
 {
+  "name": "crisis-datacenter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:server": "node server/index.js",
+    "start:server": "node server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "lint:client": "npm --prefix client run lint"
+  },
   "dependencies": {
     "react-router": "^7.14.2",
+    "socket.io": "^4.8.0",
     "socket.io-client": "^4.8.3",
     "zustand": "^5.0.12"
   },
